@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-24T02:44:00Z",
-  "fetch_ok": false,
-  "active_campaigns": 0,
-  "error": "Got HTTP 403 from Kick, likely blocked by Cloudflare. See the README troubleshooting section (KICK_COOKIE fallback)."
+  "checked_at": "2026-12-24T09:29:02Z",
+  "fetch_ok": true,
+  "active_campaigns": 26,
+  "error": null
 }
